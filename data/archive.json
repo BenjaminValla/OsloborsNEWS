@@ -1,7 +1,16 @@
 {
   "source": "https://live.euronext.com/nb/ipo-showcase",
-  "generated_at": "2026-12-17T09:46:41+00:00",
+  "generated_at": "2026-12-17T16:32:08+00:00",
   "items": [
+    {
+      "date": "18/12/2026",
+      "company": "Aqualis ASA",
+      "ticker": "AQUA",
+      "isin": "NO0010715394",
+      "location": "Oslo",
+      "market": "Euronext Growth",
+      "url": "https://live.euronext.com/nb/ipo-showcase/aqualis-asa"
+    },
     {
       "date": "09/12/2026",
       "company": "Nord Gas Solutions ASA",
